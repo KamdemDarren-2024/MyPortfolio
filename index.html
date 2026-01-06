@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title> Portfolio - Darren</title>
+    <link rel="stylesheet" href="style.css">
+<script src="https://kit.fontawesome.com/26157333bd.js" crossorigin="anonymous"></script>  
+</head>
+  <body>
+    <div id="header">  
+        <div class="container">
+            <nav>
+                <img src="images/" class="logo">
+                <center><ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <i class="fas fa-times" onclick="closemenu()"></i>
+
+                </ul></center>
+                <i class="fas fa-bars" onclick="openmenu()"></i>
+            </nav>
+            <div class="header-text">
+                <p>Graphic Designer</p>
+                <h1>Hi, i'm <span>Darren</span><br>Kamdem from Cameroon</h1>
+            </div>
+            <div class="bgimage"><img src="images/Artboard4.svg"></div>
+        </div>
+    </div>
+    <!-- ---------about--------- -->
+    <div id="about">
+        <div class="container">
+          <div class="row">
+
+            <div class="about-col-1">
+              <img src="images/20250707_090007.webp">
+            </div>
+            <div class="about-col-2">
+                <h1 class="sub-title">About Me</h1>
+                <p>Motivated and hardworking student in Publishing and Graphic Arts at ESSTIC (Higher School of Information and Communication Sciences and Techniques), passionate about creativity, innovation, and visual communication.
+I master graphic design, photo retouching, video editing, as well as the creation of 2D and 3D visual assets. I am driven by a strong desire to grow in the fields of graphic arts.
+
+                  </p>
+
+                  <div class="tab-titles">
+                      <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                      <p class="tab-links"  onclick="opentab('experience')">Experience</p>
+                      <p class="tab-links"  onclick="opentab('education')">Education</p>
+                  </div>
+                  <div class="tab-contents active-tab" id="skills">
+                      <ul>
+                        <li><span>Graphic Design :</span><br>Designing impactful visuals for your brand,like Logo design, layout, illustration, photo retouching</li>
+                        <li><span>Audiovisual : </span><br>Video editing, motion design</li>
+                        <li><span>2D Art Creation : </span><br>Pixel art, sprite sheet creation, 2D pixel art animations (Aseprite) and UI Elements</li>
+                        <li><span>3D Modeling :  </span><br>Creation of simple assets, materials, and objects (Blender)</li>
+
+                      </ul>
+                  </div>
+                  <div class="tab-contents" id="experience">
+                      <ul>
+                        <li><span>Freelance Graphic Designer</span><br>Creation of logos, posters, banners, and various graphic materials.Advanced photo retouching and video editing.</li>
+                        <li><span>Creation of Visual Assets (2D & 3D)</span><br>Design of basic 3D assets for visual projects (Blender).Creation of sprites, 2D characters, and pixel art animations (Aseprite).</li>
+                        <li><span>Game Development Experience (graphics-oriented)</span><br>Participation in the visual creation of environments, characters, and interface elements.Work on artistic style, visual coherence, and assets for video game prototypes.</li>
+                      </ul>
+                  </div>
+                  <div class="tab-contents" id="education">
+                      <ul>
+                        <li><span>ESSTIC, Ngoa-Ekélé, Yaoundé</span><br>Program: Publishing & Graphic Arts<br>Level: 2</li>
+                        <li><span>G.B.H.S Etoug-Ebe, Yaoundé</span><br>GCE Advanced Level<br>GCE Ordinary Level</li>
+                      </ul>
+                  </div>
+                  <a href="images/Kamdem Darren CV_En.pdf" download class="btn btn2">English CV</a>
+                  <a href="images/Kamdem Darren CV_Fr.pdf" download class="btn btn2">French CV</a>
+            </div>
+          </div>
+        </div>
+    </div>
+
+    <!-- ---------services--------- -->
+     <div id="services">
+        <div class="container">
+           <h1 class="sub-title">My Services</h1>
+           <div class="services-list">
+              <div>
+                  <i class="fa-solid fa-palette"></i>
+                  <h2>Graphic Design</h2>
+                  <p>I master the principles of visual hierarchy and design aesthetics to produce compelling results. Services encompass general graphic design, layout work, and advanced photo retouching, ensuring every visual element is polished, professional, and strategically effective for your audience.</p>
+                  <a href="#">Learn more</a>
+              </div>
+              <div>
+                  <i class="fas fa-home"></i>
+                  <h2>Video Editing</h2>
+                  <p>My capabilities extend into dynamic media production. I offer comprehensive video editing services, transforming raw footage into polished, engaging narratives suitable for marketing, educational content, or artistic projects across digital platforms.</p>
+                  <a href="#">Learn more</a>
+              </div>
+              <div>
+                  <i class="fa-brands fa-sketch"></i>
+                  <h2>2D & 3D Assets Creation</h2>
+                  <p>To meet the evolving demands of digital media and interactive design, I create bespoke visual assets. This includes the conception and execution of both 2D and 3D graphic elements, providing unique solutions that enhance project depth and user experience.</p>
+                  <a href="#">Learn more</a>
+              </div>
+
+           </div>
+        </div>
+     </div>
+
+     <!-- ---------portfolio--------- -->
+      <div id="portfolio">
+        <div class="container">
+          <h1 class="sub-title">My Work</h1>
+          <div class="work-list">
+            <div class="work">
+              <img src="images/work-1.webp" >
+              <div class="layer">
+                <h3>Posters</h3>
+                
+              </div>
+            </div>
+            <div class="work">
+              <img src="images/work-2.webp" >
+               <div class="layer">
+                <h3>Posters</h3>
+                
+              </div>
+            </div>
+            <div class="work">
+              <img src="images/work-3.webp" >
+               <div class="layer">
+                <h3>Posters</h3>
+                
+              </div>
+            </div>
+            <div class="work">
+              <img src="images/CJ & DFArtboard 1.webp" >
+               <div class="layer">
+                <h3>Event Branding</h3>
+                
+              </div>
+            </div>
+            <div class="work">
+              <img src="images/resto.webp" >
+               <div class="layer">
+                <h3>3D Model</h3>
+                <p>The Resto</p>
+              </div>
+            </div>
+            <div class="work">
+              <img src="images/road.webp" >
+               <div class="layer">
+                <h3>3D Model</h3>
+                <p>The Road</p>
+              </div>
+            </div>
+            <div class="work">
+              <img src="images/yaris 2008.webp" >
+               <div class="layer">
+                <h3>3D Model</h3>
+                <p>Yaris 2008</p>
+              </div>
+            </div>
+            <div class="work">
+              <img src="images/yaris verso.webp" >
+               <div class="layer">
+                <h3>3D Model</h3>
+                <p>Yaris verso</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="carousel">
+      <h2 class="pixel">My 2D PIXEL ART</h2>
+        <div class="track">
+          <!-- Set 1 -->
+          <img src="images/afro.gif">
+          <img src="images/Swag.gif">
+          <img src="images/Ashu_final_less.gif">
+          <img src="images/girl1.gif">
+          <img src="images/Sauro Gojo.gif">
+          <img src="images/Main3.gif">
+          <img src="images/npc.gif">
+          <img src="images/flying bot.gif">
+          <img src="images/cross robot.gif">
+          <img src="images/Street Light 1.gif">
+
+
+          <!-- Set 2 (duplicate) -->
+          <img src="images/afro.gif">
+          <img src="images/Swag.gif">
+          <img src="images/Ashu_final_less.gif">
+          <img src="images/girl1.gif">
+          <img src="images/Sauro Gojo.gif">
+          <img src="images/Main3.gif">
+          <img src="images/npc.gif">
+          <img src="images/flying bot.gif">
+          <img src="images/cross robot.gif">
+        </div>
+      </div>
+      <!-- ---------contact--------- -->
+
+      <div id="contact">
+        <div class="container">
+          <div class="row">
+            <div class="contact-left">
+              <h1 class="sub-title">Contact Me</h1>
+              <p><i class="fas fa-paper-plane"></i> lutherkamdemdarren@gmail.com</p>
+              <p><i class="fab fa-phone-square-alt"></i> +237 677087571</p>
+              
+            </div>
+            <div class="contact-right">
+              <form name="submit-to-google-sheet">
+                <input type="text" name="Name" placeholder="Your Name" required>
+                <input type="email" name="Email" placeholder="Your Email" required>
+                <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                <button type="submit" class="btn btn2">Submit</button>
+              </form>
+              <span id="msg"></span>
+            </div>
+          </div>
+        </div>
+        <div class="copyright">
+          <p>Copyright @ Kamdem Chenwoussi Darren Luther 2025</p>
+        </div>
+      </div>
+
+    <script>
+
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+        
+        function opentab(tabname){
+            for(tablink of tablinks){
+              tablink.classList.remove("active-link");
+            }
+              for(tabcontent of tabcontents){
+               tabcontent.classList.remove("active-tab");
+            }
+            event.currentTarget.classList.add("active-link");
+            document.getElementById(tabname).classList.add("active-tab");
+        }
+
+    </script>
+
+    <script>
+
+          var sidemenu = document.getElementById("sidemenu");
+
+          function openmenu(){
+            sidemenu.style.right = "0";
+          }
+          function closemenu(){
+            sidemenu.style.right = "-200px";
+          }
+
+    </script>
+
+    <script>
+  const scriptURL = 'https://script.google.com/macros/s/AKfycbx-j7P6wjogGKyBz-oPvdikntWvUWPhdjOd278rltgakBZh8EUoV5D3v3oMjeB5SLusZA/exec';
+  const form = document.forms['submit-to-google-sheet']
+  const msg = document.getElementById("msg")
+
+  form.addEventListener('submit', e => {
+    e.preventDefault()
+    fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+      .then(response => {
+        msg.innerHTML = "Message sent successfully"
+        setTimeout(function(){
+            msg.innerHTML = ""
+        },5000)
+        form.reset()
+      } )
+      .catch(error => console.error('Error!', error.message))
+  })
+    </script>
+
+  </body>
+</html>
